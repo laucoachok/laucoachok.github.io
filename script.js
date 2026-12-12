@@ -16,8 +16,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Mobile menu toggle
     navToggle.addEventListener('click', function() {
-        navToggle.classList.toggle('active');
+        const isOpen = navToggle.classList.toggle('active');
         navMenu.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        navToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
     });
 
     // Close mobile menu on link click
@@ -25,7 +27,20 @@ document.addEventListener('DOMContentLoaded', function() {
         link.addEventListener('click', function() {
             navToggle.classList.remove('active');
             navMenu.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.setAttribute('aria-label', 'Abrir menú');
         });
+    });
+
+    // Close mobile menu with Escape
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+            navToggle.classList.remove('active');
+            navMenu.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.setAttribute('aria-label', 'Abrir menú');
+            navToggle.focus();
+        }
     });
 
     // Active link highlight on scroll
@@ -85,10 +100,10 @@ document.addEventListener('DOMContentLoaded', function() {
             const message = formData.get('message');
 
             const serviceLabel = {
-                'sesion': 'Sesión 1 a 1',
-                'taller': 'Talleres Grupales',
-                'ebook': 'Libros',
-                'minis': 'Mis Minis',
+                'sesion': 'Sesión Brújula',
+                'taller': 'Talleres grupales',
+                'ebook': 'Ebooks y cuadernillos',
+                'minis': 'Minis',
                 'otro': 'Otra consulta'
             }[service] || service;
 
@@ -100,7 +115,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
             window.open(
                 `https://wa.me/541141984681?text=${encodeURIComponent(whatsappMessage)}`,
-                '_blank'
+                '_blank',
+                'noopener'
             );
 
             // Show success message

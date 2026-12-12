@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Nueva Etapa · CreaTuSer</title>
+    <meta name="description" content="Tres tomos, tres bonos, una app para el día a día y una sesión de 70 minutos. Un camino ordenado para la etapa que empieza, con material de CreaTuSer.">
+    <meta name="theme-color" content="#C4704B">
+
+    <meta property="og:type" content="product">
+    <meta property="og:site_name" content="CreaTuSer · Laura Lescano">
+    <meta property="og:title" content="Kit Nueva Etapa · CreaTuSer">
+    <meta property="og:description" content="Tres tomos, tres bonos, una app y una sesión. Para la etapa que empieza, a tu ritmo.">
+    <meta property="og:url" content="https://laucoachok.github.io/kit-nueva-etapa.html">
+    <meta property="og:image" content="https://laucoachok.github.io/imagenes/og-kit-nueva-etapa.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="es_AR">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://laucoachok.github.io/kit-nueva-etapa.html">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23C4704B'/%3E%3Ctext x='50' y='69' font-family='Georgia,serif' font-size='58' fill='%23F5EDE4' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Kit Nueva Etapa",
+      "description": "Tres tomos, tres bonos, una app de acompañamiento y una sesión de 70 minutos. Material de trabajo personal de CreaTuSer para mujeres en transición.",
+      "brand": { "@type": "Brand", "name": "CreaTuSer" },
+      "image": "https://laucoachok.github.io/imagenes/og-kit-nueva-etapa.jpg",
+      "url": "https://laucoachok.github.io/kit-nueva-etapa.html",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "ARS",
+        "price": "89900",
+        "availability": "https://schema.org/InStock",
+        "url": "https://laucoachok.github.io/kit-nueva-etapa.html"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .kit-hero {
+            padding: 140px 0 72px;
+            background: linear-gradient(160deg, #F5EDE4 0%, #EFE3D6 58%, #E8D8C4 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .kit-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle fill='%23C4704B' opacity='.05' cx='18' cy='22' r='2'/%3E%3Ccircle fill='%23A3B18A' opacity='.06' cx='82' cy='70' r='2.4'/%3E%3Ccircle fill='%23C9A96E' opacity='.05' cx='55' cy='40' r='1.4'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+        .kit-hero .container { position: relative; z-index: 1; }
+        .kit-hero-grid {
+            display: grid;
+            grid-template-columns: 1.06fr 0.94fr;
+            gap: 52px;
+            align-items: center;
+        }
+        .kit-hero .section-tag { margin-bottom: 10px; }
+        .kit-hero h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4.6vw, 3.4rem);
+            font-weight: 600;
+            line-height: 1.12;
+            color: var(--brown);
+            margin-bottom: 18px;
+        }
+        .kit-hero .lead {
+            font-family: var(--font-quote);
+            font-size: 1.35rem;
+            line-height: 1.5;
+            color: #5b4d41;
+            margin-bottom: 22px;
+        }
+        .kit-hero .lead strong { font-weight: 600; }
+        .kit-hero-figure img {
+            width: 100%;
+            height: auto;
+            border-radius: 18px;
+            box-shadow: var(--shadow-lg);
+            display: block;
+        }
+        .kit-hero-figure figcaption {
+            font-size: 0.85rem;
+            color: #7a6a60;
+            margin-top: 10px;
+            text-align: center;
+        }
+        .price-line {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 6px 0 6px;
+        }
+        .price-now {
+            font-family: var(--font-heading);
+            font-size: 2.4rem;
+            font-weight: 600;
+            color: var(--brown);
+            line-height: 1;
+        }
+        .price-old {
+            font-size: 1.05rem;
+            color: #8a7a6c;
+            text-decoration: line-through;
+        }
+        .price-note {
+            font-size: 0.95rem;
+            color: #6b5a4c;
+            margin-bottom: 4px;
+        }
+        .price-ref {
+            font-size: 0.82rem;
+            color: #8a7a6c;
+            margin-top: 10px;
+        }
+        .kit-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 24px;
+        }
+        .kit-section { padding: 68px 0; }
+        .kit-section.alt { background: var(--beige-light); }
+        .kit-section .section-subtitle { max-width: 640px; }
+        .kit-section-head { margin-bottom: 34px; }
+        .kit-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+        .kit-card {
+            background: var(--white);
+            border: 1px solid #e8ddd2;
+            border-radius: 16px;
+            padding: 26px 24px;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+        }
+        .kit-card-art {
+            margin: -26px -24px 18px;
+            overflow: hidden;
+            background: #F6EEE5;
+            border-bottom: 1px solid #efe4d9;
+        }
+        .kit-card-art img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .kit-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            color: var(--brown);
+            margin-bottom: 4px;
+            line-height: 1.25;
+        }
+        .kit-card .kit-card-sub {
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--orange);
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .kit-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px;
+        }
+        .kit-card li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 8px;
+            font-size: 0.97rem;
+            color: #5b4d41;
+        }
+        .kit-card li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--teal);
+        }
+        .kit-card p {
+            font-size: 0.97rem;
+            color: #5b4d41;
+            margin: 0;
+        }
+        .kit-card p + p { margin-top: 10px; }
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+        .two-col .kit-card { padding: 30px 28px; }
+        .two-col .kit-card.no { border-color: #e3d5c9; background: #fbf7f2; }
+        .two-col .kit-card.no li::before { background: #c9b9ab; }
+        .steps { display: grid; gap: 0; margin-top: 6px; }
+        .step {
+            display: grid;
+            grid-template-columns: 104px 1fr;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #e8ddd2;
+            align-items: start;
+        }
+        .step:first-child { border-top: 1px solid #e8ddd2; }
+        .step-when {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--orange);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+        .step-what strong { display: block; font-size: 1.05rem; margin-bottom: 3px; }
+        .step-what span { font-size: 0.97rem; color: #5b4d41; }
+        .faq { max-width: 780px; }
+        .faq details {
+            border-bottom: 1px solid #e8ddd2;
+            padding: 16px 0;
+        }
+        .faq details:first-of-type { border-top: 1px solid #e8ddd2; }
+        .faq summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--brown);
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            align-items: start;
+        }
+        .faq summary::-webkit-details-marker { display: none; }
+        .faq summary::after {
+            content: "+";
+            font-size: 1.3rem;
+            line-height: 1;
+            color: var(--orange);
+            flex: 0 0 auto;
+        }
+        .faq details[open] summary::after { content: "–"; }
+        .faq details p {
+            margin-top: 12px;
+            font-size: 0.98rem;
+            color: #5b4d41;
+        }
+        .price-panel {
+            background: var(--white);
+            border: 1px solid #e8ddd2;
+            border-radius: 20px;
+            padding: 36px 34px;
+            box-shadow: var(--shadow-md);
+            max-width: 640px;
+        }
+        .price-panel .price-now { font-size: 2.8rem; }
+        .price-panel .btn { margin-top: 20px; }
+        .price-panel .includes {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0 0;
+            border-top: 1px solid #e8ddd2;
+            padding-top: 18px;
+        }
+        .price-panel .includes li {
+            font-size: 0.95rem;
+            color: #5b4d41;
+            margin-bottom: 8px;
+            padding-left: 22px;
+            position: relative;
+        }
+        .price-panel .includes li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--teal-dark);
+            font-weight: 700;
+        }
+        .kit-close {
+            text-align: center;
+            padding: 72px 0 80px;
+            background: linear-gradient(180deg, #F5EDE4 0%, #EFE3D6 100%);
+        }
+        .kit-close h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(1.9rem, 4vw, 2.6rem);
+            color: var(--brown);
+            margin-bottom: 14px;
+            line-height: 1.2;
+        }
+        .kit-close p {
+            font-family: var(--font-quote);
+            font-size: 1.25rem;
+            color: #5b4d41;
+            max-width: 560px;
+            margin: 0 auto 24px;
+        }
+        .kit-ethics {
+            font-size: 0.92rem;
+            color: #6b5a4c;
+            max-width: 720px;
+            margin: 28px auto 0;
+            line-height: 1.6;
+        }
+        @media (max-width: 900px) {
+            .kit-hero { padding: 120px 0 56px; }
+            .kit-hero-grid { grid-template-columns: 1fr; gap: 32px; }
+            .kit-grid { grid-template-columns: 1fr 1fr; }
+            .two-col { grid-template-columns: 1fr; }
+            .kit-section { padding: 52px 0; }
+            .step { grid-template-columns: 1fr; gap: 6px; }
+            .price-panel { padding: 28px 24px; }
+        }
+        @media (max-width: 560px) {
+            .price-now { font-size: 2rem; }
+            .kit-grid { grid-template-columns: 1fr; }
+            .kit-actions { flex-direction: column; align-items: stretch; }
+            .kit-actions .btn {
+                width: 100%;
+                max-width: none;
+                text-align: center;
+            }
+            .price-panel .btn { max-width: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">CreaTuSer</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-controls="navMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="index.html#sobre-mi" class="nav-link">Sobre mí</a></li>
+                <li><a href="index.html#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="index.html#ebook" class="nav-link">Ebooks</a></li>
+                <li><a href="index.html#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="index.html#contacto" class="nav-link nav-cta">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+    <header class="kit-hero" id="inicio">
+        <div class="container">
+            <div class="kit-hero-grid">
+                <div>
+                    <span class="section-tag">Kit Nueva Etapa</span>
+                    <h1>Un orden para la etapa que empieza</h1>
+                    <p class="lead">Tres tomos, tres bonos, una app para el día a día y una sesión de 70 minutos conmigo. Todo en un solo lugar, para hacer a tu ritmo.</p>
+                    <div class="price-line">
+                        <span class="price-old">$129.400</span>
+                        <span class="price-now">$89.900</span>
+                    </div>
+                    <p class="price-note">Pago único · si te sirve pagar en cuotas, preguntá al escribir</p>
+                    <p class="price-ref">Precio de referencia en pesos argentinos. Las primeras diez personas lo llevan a <strong>$69.900</strong>: confirmá el monto y la forma de pago al escribir.</p>
+                    <div class="kit-actions">
+                        <a href="https://wa.me/541141984681?text=Hola%20Laura!%20Quiero%20el%20Kit%20Nueva%20Etapa.%20Vengo%20de%20la%20web.%20%C2%BFMe%20pas%C3%A1s%20el%20link%20de%20pago%20y%20el%20precio%20vigente%3F" class="btn btn-primary" target="_blank" rel="noopener">Quiero mi kit</a>
+                        <a href="#incluye" class="btn btn-outline">Ver qué incluye</a>
+                    </div>
+                </div>
+                <figure class="kit-hero-figure">
+                    <img src="imagenes/kit-nueva-etapa.jpg" alt="Ilustración del Kit Nueva Etapa: una rueda de seis sectores alrededor de una semilla" width="1200" height="845" decoding="async">
+                    <figcaption>Kit Nueva Etapa · material de trabajo personal · A4</figcaption>
+                </figure>
+            </div>
+        </div>
+    </header>
+
+    <section class="kit-section" id="momento">
+        <div class="container">
+            <div class="kit-section-head">
+                <span class="section-tag">El momento</span>
+                <h2 class="section-title">Cuando una etapa termina y la otra todavía no tiene forma</h2>
+            </div>
+            <p style="max-width: 760px; font-size: 1.05rem; color: #5b4d41; margin-bottom: 18px;">Hay un momento en que una etapa se cierra y la siguiente todavía no tiene nombre. No es falta de ganas. Es que no hay un orden: todo lo que hay que mirar, soltar y construir está mezclado.</p>
+            <p style="max-width: 760px; font-size: 1.05rem; color: #5b4d41;">Y lo que aparece en ese hueco no es un curso de cuarenta horas. Es un lugar donde mirar, escribir, pintar y volver a empezar sin apuro. Eso es lo que armé.</p>
+            <blockquote style="font-family: var(--font-quote); font-size: 1.4rem; line-height: 1.45; color: #4A3F35; border-left: 4px solid #C4704B; padding-left: 22px; margin: 34px 0 0; max-width: 700px;">No empezás de cero, empezás de experiencia.</blockquote>
+        </div>
+    </section>
+
+    <section class="kit-section alt" id="para-quien">
+        <div class="container">
+            <div class="kit-section-head">
+                <span class="section-tag">Para quién es</span>
+                <h2 class="section-title">Antes de comprar, miralo con honestidad</h2>
+                <p class="section-subtitle">Este kit no es para todo el mundo, y prefiero decirlo antes.</p>
+            </div>
+            <div class="two-col">
+                <article class="kit-card">
+                    <h3 class="kit-card-sub">Es para vos si</h3>
+                    <ul>
+                        <li>Cerraste una etapa y no sabés por dónde empezar.</li>
+                        <li>Ya probaste con cuadernillos sueltos y querés el camino completo.</li>
+                        <li>Podés sostener veinte minutos por día, tres veces por semana.</li>
+                        <li>Te gusta tener todo junto, con un orden que no tengas que inventar.</li>
+                    </ul>
+                </article>
+                <article class="kit-card no">
+                    <h3 class="kit-card-sub">No es para vos si</h3>
+                    <ul>
+                        <li>Buscás un resultado en una semana.</li>
+                        <li>Estás atravesando una crisis y necesitás contención profesional.</li>
+                        <li>Querés que alguien te diga qué hacer con tu vida.</li>
+                        <li>Preferís comprar de a una pieza.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="kit-section" id="incluye">
+        <div class="container">
+            <div class="kit-section-head">
+                <span class="section-tag">Qué incluye</span>
+                <h2 class="section-title">Tres tomos, tres bonos, una app y una sesión</h2>
+                <p class="section-subtitle">Doce cuadernillos y libros, más la app y la sesión. Todos los materiales se leen en pantalla o se imprimen en A4.</p>
+            </div>
+            <div class="kit-grid">
+                <article class="kit-card">
+                    <figure class="kit-card-art"><img src="imagenes/tomo-1.jpg" alt="Tomo 1: una ventana en arco abierta a un paisaje con sol" width="720" height="507" loading="lazy" decoding="async"></figure>
+                    <h3>Tomo 1 · Mirar dónde estás</h3>
+                    <p class="kit-card-sub">Punto de partida</p>
+                    <p>Mi Vision Board, Mi Ikigai y la rueda de la vida. Para ver qué hay antes de pedirte que cambies algo.</p>
+                </article>
+                <article class="kit-card">
+                    <figure class="kit-card-art"><img src="imagenes/tomo-2.jpg" alt="Tomo 2: una rama que suelta hojas sobre una piedra" width="720" height="507" loading="lazy" decoding="async"></figure>
+                    <h3>Tomo 2 · Soltar lo que pesa</h3>
+                    <p class="kit-card-sub">Lo que quedó abierto</p>
+                    <p>Todo Lo Que Cargo y Lo que se fue sin despedida. Para nombrar lo que quedó sin cerrar, sin apuro y sin forzar.</p>
+                </article>
+                <article class="kit-card">
+                    <figure class="kit-card-art"><img src="imagenes/tomo-3.jpg" alt="Tomo 3: tres bloques que suben con un brote en el más alto" width="720" height="507" loading="lazy" decoding="async"></figure>
+                    <h3>Tomo 3 · Construir la nueva versión</h3>
+                    <p class="kit-card-sub">La práctica</p>
+                    <p>Construyendo mi nueva versión y Escribir para volver a vos. Para pasar de la mirada a la práctica, con lápiz en mano.</p>
+                </article>
+                <article class="kit-card">
+                    <h3>Bono 1 · El cuerpo también</h3>
+                    <p class="kit-card-sub">Cuerpo</p>
+                    <p>Mujer Presente y tres pausas guiadas de cinco minutos. Porque esto no pasa solo por la cabeza.</p>
+                </article>
+                <article class="kit-card">
+                    <h3>Bono 2 · Manos que ordenan</h3>
+                    <p class="kit-card-sub">Manos</p>
+                    <p>Mandalas para volver a vos y Pintar tu nueva versión. Porque hay cosas que se ordenan sin hablar.</p>
+                </article>
+                <article class="kit-card">
+                    <h3>Bono 3 · Si hay un negocio adentro</h3>
+                    <p class="kit-card-sub">Trabajo</p>
+                    <p>Todo Lo Que Atreves y Vender Sin Gritar. Porque muchas transiciones incluyen un emprendimiento.</p>
+                </article>
+            </div>
+
+            <div class="two-col" style="margin-top: 22px;">
+                <article class="kit-card">
+                    <h3>La app Mi Nueva Etapa</h3>
+                    <p class="kit-card-sub">Para el día a día</p>
+                    <p>Tu punto de partida, tus metas y un check-in de un minuto. Sin puntajes ni rachas que se cortan: un lugar para volver.</p>
+                </article>
+                <article class="kit-card">
+                    <h3>Una sesión de las Tres Voces</h3>
+                    <p class="kit-card-sub">70 minutos conmigo</p>
+                    <p>Coaching, arteterapia y mindfulness en un mismo encuentro, para abrir el kit y elegir por dónde empezar.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="kit-section alt" id="como-se-usa">
+        <div class="container">
+            <div class="kit-section-head">
+                <span class="section-tag">Cómo se usa</span>
+                <h2 class="section-title">Ocho semanas, a tu ritmo</h2>
+                <p class="section-subtitle">Es una sugerencia, no un calendario. Si un tomo te lleva el doble, está bien.</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <span class="step-when">Día 1</span>
+                    <div class="step-what">
+                        <strong>La sesión y el punto de partida</strong>
+                        <span>Hacemos la sesión de las Tres Voces y cargás tu punto de partida en la app.</span>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-when">Semana 1</span>
+                    <div class="step-what">
+                        <strong>Tomo 1 · Mirar</strong>
+                        <span>Sin decisiones, solo mirada. La rueda, el vision board y el Ikigai.</span>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-when">Semanas 2 a 4</span>
+                    <div class="step-what">
+                        <strong>Tomo 2 · Soltar</strong>
+                        <span>Lo que pesa, nombrado. Una práctica por semana, sin apuro.</span>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-when">Semanas 5 a 8</span>
+                    <div class="step-what">
+                        <strong>Tomo 3 · Construir</strong>
+                        <span>La práctica: escribir, decidir y armar la nueva versión.</span>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-when">Siempre</span>
+                    <div class="step-what">
+                        <strong>Los bonos y la app</strong>
+                        <span>Los bonos, cuando los necesites. El check-in, un minuto por día.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="kit-section" id="precio">
+        <div class="container">
+            <div class="kit-section-head">
+                <span class="section-tag">Precio</span>
+                <h2 class="section-title">Un pago, todo el kit</h2>
+                <p class="section-subtitle">Sin membresías, sin renovaciones y sin cursos por hora.</p>
+            </div>
+            <div class="price-panel">
+                <div class="price-line">
+                    <span class="price-old">$129.400</span>
+                    <span class="price-now">$89.900</span>
+                </div>
+                <p class="price-note">Pago único. No es una suscripción.</p>
+                <p class="price-ref">Precio de lanzamiento para las primeras 10 personas: <strong>$69.900</strong>. Si te sirve pagar en cuotas, preguntá al escribir.</p>
+                <ul class="includes">
+                    <li>12 cuadernillos y libros en PDF, para leer o imprimir</li>
+                    <li>La app Mi Nueva Etapa, con acceso durante todo el recorrido</li>
+                    <li>Una sesión de 70 minutos, en persona o por video</li>
+                    <li>El orden de la carpeta ya armado: no hay que decidir qué sigue</li>
+                </ul>
+                <p class="price-ref" style="margin-bottom: 18px;">Cómo comprás: me escribís por WhatsApp desde esta página, te paso el link de pago y, cuando queda acreditado, te envío la carpeta completa con los PDF y el acceso a la app.</p>
+                <a href="https://wa.me/541141984681?text=Hola%20Laura!%20Quiero%20el%20Kit%20Nueva%20Etapa.%20Vengo%20de%20la%20web.%20%C2%BFMe%20pas%C3%A1s%20el%20link%20de%20pago%20y%20el%20precio%20vigente%3F" class="btn btn-primary" target="_blank" rel="noopener">Quiero mi kit</a>
+                <p class="price-ref">Precios de referencia en pesos argentinos. Antes de pagar, confirmá el monto y la forma de pago por WhatsApp. No se promete ningún resultado: es material de trabajo personal.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="kit-section alt" id="preguntas">
+        <div class="container">
+            <div class="kit-section-head">
+                <span class="section-tag">Preguntas frecuentes</span>
+                <h2 class="section-title">Lo que suelen preguntarme</h2>
+            </div>
+            <div class="faq">
+                <details>
+                    <summary>¿Cómo compro?</summary>
+                    <p>Me escribís por WhatsApp con el botón de esta página. Te paso el link de pago y, cuando queda acreditado, te envío la carpeta con los PDF, el acceso a la app y el turno para la sesión.</p>
+                </details>
+                <details>
+                    <summary>¿Puedo pagar en cuotas?</summary>
+                    <p>Preguntámelo al escribir. Depende del medio de pago, así que prefiero confirmártelo antes que prometerte algo que después no se cumple.</p>
+                </details>
+                <details>
+                    <summary>¿Es un curso?</summary>
+                    <p>No. No hay clases ni horarios. Son cuadernillos, libros y una app, para hacer a tu ritmo.</p>
+                </details>
+                <details>
+                    <summary>¿Tengo que imprimirlo?</summary>
+                    <p>No hace falta. Se puede completar en pantalla. Si preferís papel, está pensado en A4.</p>
+                </details>
+                <details>
+                    <summary>¿Necesito saber dibujar?</summary>
+                    <p>No. Las láminas son para pintar, no para dibujar bien.</p>
+                </details>
+                <details>
+                    <summary>¿La app reemplaza las sesiones?</summary>
+                    <p>No. La app acompaña entre sesiones. La sesión es conmigo, en persona o por video.</p>
+                </details>
+                <details>
+                    <summary>¿Y si la app no me funciona?</summary>
+                    <p>Escribime y lo resolvemos. Si no lo resolvemos, te devuelvo el valor de esa parte.</p>
+                </details>
+                <details>
+                    <summary>¿Sirve si estoy en un momento muy difícil?</summary>
+                    <p>Con dolor intenso, la respuesta honesta es que esto no alcanza. Te voy a derivar a un profesional habilitado y te acompaño en esa derivación.</p>
+                </details>
+                <details>
+                    <summary>¿Cuánto tiempo me va a llevar?</summary>
+                    <p>Ocho semanas, con tres prácticas por semana de veinte minutos. Se puede estirar.</p>
+                </details>
+                <details>
+                    <summary>¿Puedo regalarlo?</summary>
+                    <p>Sí. Escribime y lo preparamos a nombre de quien lo recibe.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="kit-close" id="cierre">
+        <div class="container">
+            <h2>Creá quién querés ser</h2>
+            <p>El resto va a encontrar su lugar. Si querés ver si el kit es para vos, escribime y lo pensamos juntas.</p>
+            <a href="https://wa.me/541141984681?text=Hola%20Laura!%20Quiero%20saber%20si%20el%20Kit%20Nueva%20Etapa%20es%20para%20m%C3%AD.%20Vengo%20de%20la%20web." class="btn btn-primary" target="_blank" rel="noopener">Escribime y empecemos juntas 🦋</a>
+            <p class="kit-ethics">El coaching, la arteterapia y el mindfulness no reemplazan tratamiento psicológico o psiquiátrico. Este kit no diagnostica ni promete resultados: ofrece material de trabajo personal y un encuadre con permiso para parar. Si estás en crisis, llamá al 911 o a la línea de salud mental de tu provincia (en CABA, 135).</p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">CreaTuSer · Laura Lescano</span>
+                    <p class="footer-tagline">Coaching ontológico · Arteterapia · Mindfulness</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#sobre-mi">Sobre mí</a>
+                    <a href="index.html#servicios">Servicios</a>
+                    <a href="index.html#ebook">Tienda</a>
+                    <a href="index.html#contacto">Contacto</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/laucoachok" target="_blank" rel="noopener" aria-label="Instagram de Laura Lescano">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/541141984681?text=Hola%20Laura!%20Vengo%20de%20la%20web%20y%20quer%C3%ADa%20hacerte%20una%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp de Laura Lescano">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:laucoachok@gmail.com" aria-label="Email de Laura Lescano">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <rect x="2" y="4" width="20" height="16" rx="3"/>
+                            <path d="m3 7 9 6 9-6"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <p class="disclaimer">
+                El coaching, la arteterapia y el mindfulness no reemplazan tratamiento psicológico o psiquiátrico. Si estás atravesando una crisis, llamá al 911 o a la línea de salud mental de tu provincia (en CABA, 135).
+                Los precios están en pesos argentinos y son valores de referencia: confirmá el monto y la forma de pago al escribir.
+            </p>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CreaTuSer · Laura Lescano. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/541141984681?text=Hola%20Laura!%20Quiero%20el%20Kit%20Nueva%20Etapa.%20Vengo%20de%20la%20web." target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+        </svg>
+        <span>Escribime</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
