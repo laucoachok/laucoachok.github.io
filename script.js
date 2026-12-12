@@ -104,6 +104,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 'taller': 'Talleres grupales',
                 'ebook': 'Ebooks y cuadernillos',
                 'minis': 'Minis',
+                'cuadernillos': 'Cuadernillos y libros para pintar',
+                'kit': 'Kit Nueva Etapa',
                 'otro': 'Otra consulta'
             }[service] || service;
 

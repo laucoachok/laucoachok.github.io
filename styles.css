@@ -586,6 +586,69 @@ body {
     background: linear-gradient(135deg, var(--brown) 0%, #3d2e25 100%);
 }
 
+/* CUADERNILLOS - acento malva */
+.cuadernillos {
+    background: linear-gradient(135deg, #8a5f6e 0%, #684653 100%);
+}
+
+.regalo-band {
+    display: grid;
+    grid-template-columns: 168px 1fr;
+    gap: 28px;
+    align-items: center;
+    margin-top: 36px;
+    padding: 24px 28px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 16px;
+}
+
+.regalo-band img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: var(--shadow-lg);
+}
+
+.regalo-band h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--white);
+    margin-bottom: 8px;
+}
+
+.regalo-band p {
+    font-size: 0.97rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 16px;
+    max-width: 620px;
+}
+
+.regalo-band .btn {
+    width: auto;
+    max-width: none;
+}
+
+@media (max-width: 640px) {
+    .regalo-band {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .regalo-band img {
+        max-width: 170px;
+    }
+
+    .regalo-band .btn {
+        width: 100%;
+        max-width: none;
+        display: block;
+    }
+}
+
 .ebook .container {
     display: block;
 }
