@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Add fade-in class to elements
     const animateElements = document.querySelectorAll(
-        '.service-card, .testimonial-card, .about-content, .about-image, .ebook-content, .ebook-image, .contact-info, .contact-form'
+        '.service-card, .pack-card, .testimonial-card, .about-content, .about-image, .ebook-content, .ebook-image, .contact-info, .contact-form'
     );
 
     animateElements.forEach(function(el) {

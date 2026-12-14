@@ -1025,6 +1025,121 @@ body {
     margin-top: 4px;
 }
 
+/* PACKS */
+.packs {
+    padding: 100px 0;
+    background: var(--white);
+    scroll-margin-top: 80px;
+}
+
+.packs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.pack-card {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 32px;
+    background: var(--beige-light);
+    border: 1px solid rgba(74, 63, 53, 0.12);
+    border-radius: 18px;
+}
+
+.pack-card.featured {
+    background: #FDF6EF;
+    border: 2px solid var(--orange);
+}
+
+.pack-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--orange-dark);
+    margin: 0 0 14px;
+}
+
+.pack-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 14px;
+}
+
+.pack-description {
+    font-size: 0.98rem;
+    line-height: 1.7;
+    color: var(--brown-light);
+    margin-bottom: 20px;
+}
+
+.pack-features {
+    list-style: none;
+    margin-bottom: 26px;
+}
+
+.pack-features li {
+    padding: 7px 0;
+    font-size: 0.95rem;
+    color: var(--brown-light);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pack-features li::before {
+    content: '→';
+    color: var(--orange);
+    font-weight: 600;
+}
+
+.pack-price {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 22px;
+    line-height: 1.2;
+}
+
+.pack-price span {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--brown-light);
+    margin-top: 6px;
+}
+
+.pack-card .btn {
+    margin-top: auto;
+}
+
+.packs-note {
+    max-width: 760px;
+    margin: 30px auto 0;
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--brown-light);
+}
+
+.packs-note a {
+    color: var(--orange-dark);
+    font-weight: 600;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+    .packs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* TESTIMONIALS */
 .testimonials {
     padding: 120px 0;
