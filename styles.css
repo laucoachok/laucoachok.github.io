@@ -1039,6 +1039,11 @@ body {
     align-items: stretch;
 }
 
+.packs-grid--single {
+    grid-template-columns: minmax(0, 760px);
+    justify-content: center;
+}
+
 .pack-card {
     display: flex;
     flex-direction: column;
