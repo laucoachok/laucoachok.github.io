@@ -553,7 +553,7 @@ body {
 
 .service-closing {
     font-family: var(--font-quote);
-    font-size: 1.15rem;
+    font-size: 1.2rem;
     line-height: 1.5;
     margin: -8px 0 20px;
     padding-left: 14px;
@@ -562,7 +562,7 @@ body {
 }
 
 .service-card.featured .service-closing {
-    color: rgba(255, 255, 255, 0.92);
+    color: var(--white);
     border-left-color: rgba(255, 255, 255, 0.6);
 }
 
