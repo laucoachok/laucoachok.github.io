@@ -103,9 +103,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 'sesion': 'Sesión Brújula',
                 'taller': 'Talleres grupales',
                 'mentoria': 'Mentoría con Lau (negocio)',
-                'ebook': 'Ebooks y cuadernillos',
-                'minis': 'Minis',
-                'cuadernillos': 'Cuadernillos y libros para pintar',
+                'ebook': 'Ebooks',
+                'minis': 'Mini ebooks',
                 'kit': 'Kit Nueva Etapa',
                 'otro': 'Otra consulta'
             }[service] || service;
