@@ -982,7 +982,7 @@ body {
     font-family: var(--font-body);
     font-size: 0.9rem;
     font-weight: 400;
-    color: #7a6a60;
+    color: var(--brown-light);
     margin-top: 4px;
 }
 
