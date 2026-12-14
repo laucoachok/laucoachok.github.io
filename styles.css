@@ -551,6 +551,21 @@ body {
     color: var(--white);
 }
 
+.service-closing {
+    font-family: var(--font-quote);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    margin: -8px 0 20px;
+    padding-left: 14px;
+    border-left: 2px solid var(--orange);
+    color: var(--brown-light);
+}
+
+.service-card.featured .service-closing {
+    color: rgba(255, 255, 255, 0.92);
+    border-left-color: rgba(255, 255, 255, 0.6);
+}
+
 .service-price {
     font-family: var(--font-heading);
     font-size: 1.6rem;
