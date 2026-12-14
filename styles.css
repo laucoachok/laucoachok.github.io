@@ -612,6 +612,15 @@ body {
     scroll-margin-top: 110px;
 }
 
+.mentoria-audience {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--orange-dark);
+    margin: -6px 0 16px;
+}
+
 .mentoria-card .service-price span {
     display: block;
     font-family: var(--font-body);
@@ -852,6 +861,21 @@ body {
     grid-template-columns: repeat(5, 1fr);
     gap: 24px;
     align-items: start;
+}
+
+.store-group {
+    grid-column: 1 / -1;
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: var(--white);
+    margin: 34px 0 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.store-group:first-child {
+    margin-top: 0;
 }
 
 .ebook-book {
