@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mi Nueva Etapa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EDE4"/>
+      <stop offset="100%" stop-color="#EEDFD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#C4704B" stroke-width="10"/>
+  <circle cx="256" cy="256" r="128" fill="none" stroke="#E8C4B8" stroke-width="8"/>
+  <path d="M256 142c-44 0-80 36-80 80 0 58 80 148 80 148s80-90 80-148c0-44-36-80-80-80Z" fill="#E8C4B8" stroke="#C4704B" stroke-width="7"/>
+  <circle cx="256" cy="222" r="30" fill="#FBF7F2" stroke="#C4704B" stroke-width="6"/>
+  <path d="M196 398h120" stroke="#A3B18A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M170 256c0-47 39-86 86-86" stroke="#C9A96E" stroke-width="8" stroke-linecap="round"/>
+</svg>

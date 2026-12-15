@@ -1,0 +1,19 @@
+{
+  "name": "Mi Nueva Etapa",
+  "short_name": "Mi Etapa",
+  "description": "Un espacio para registrar dónde estás, qué querés mover y cómo venís. Parte del kit de CreaTuSer.",
+  "lang": "es-AR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF7F2",
+  "theme_color": "#C4704B",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
